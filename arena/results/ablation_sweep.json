@@ -1,0 +1,90 @@
+[
+  {
+    "win_rate": 96.88,
+    "wins": 62,
+    "games": 64,
+    "avg_diff": 3702.0,
+    "max_ms": 60,
+    "avg_warn": 1.59,
+    "elapsed_s": 147.1,
+    "per_opp": {
+      "v2_bot": "15W-1L (93.75%, diff +1892.0, max_ms=47)",
+      "opp_economic": "16W-0L (100.0%, diff +3832.8, max_ms=44)",
+      "opp_aggressive": "16W-0L (100.0%, diff +3722.9, max_ms=49)",
+      "opp_balanced": "15W-1L (93.75%, diff +5360.2, max_ms=60)"
+    },
+    "name": "v3_2_carriers3_scout",
+    "env": {
+      "V3_CARRIERS": "1",
+      "V3_MAX_CARRIERS": "3",
+      "V3_SCOUT": "1",
+      "V3_FLEET_DIV": "31"
+    }
+  },
+  {
+    "win_rate": 93.75,
+    "wins": 60,
+    "games": 64,
+    "avg_diff": 4390.1,
+    "max_ms": 65,
+    "avg_warn": 1.8,
+    "elapsed_s": 158.1,
+    "per_opp": {
+      "v2_bot": "14W-2L (87.5%, diff +3279.8, max_ms=59)",
+      "opp_economic": "16W-0L (100.0%, diff +4268.8, max_ms=65)",
+      "opp_aggressive": "16W-0L (100.0%, diff +3722.9, max_ms=65)",
+      "opp_balanced": "14W-2L (87.5%, diff +6288.7, max_ms=53)"
+    },
+    "name": "v3_2_pure_miners",
+    "env": {
+      "V3_CARRIERS": "0",
+      "V3_MAX_CARRIERS": "0",
+      "V3_SCOUT": "1",
+      "V3_FLEET_DIV": "31"
+    }
+  },
+  {
+    "win_rate": 93.75,
+    "wins": 60,
+    "games": 64,
+    "avg_diff": 4708.6,
+    "max_ms": 57,
+    "avg_warn": 0.7,
+    "elapsed_s": 175.2,
+    "per_opp": {
+      "v2_bot": "14W-2L (87.5%, diff +3536.8, max_ms=47)",
+      "opp_economic": "16W-0L (100.0%, diff +4337.4, max_ms=52)",
+      "opp_aggressive": "14W-2L (87.5%, diff +4303.2, max_ms=57)",
+      "opp_balanced": "16W-0L (100.0%, diff +6656.9, max_ms=52)"
+    },
+    "name": "v3_2_no_scout",
+    "env": {
+      "V3_CARRIERS": "1",
+      "V3_MAX_CARRIERS": "3",
+      "V3_SCOUT": "0",
+      "V3_FLEET_DIV": "31"
+    }
+  },
+  {
+    "win_rate": 98.44,
+    "wins": 63,
+    "games": 64,
+    "avg_diff": 3862.8,
+    "max_ms": 91,
+    "avg_warn": 1.98,
+    "elapsed_s": 173.7,
+    "per_opp": {
+      "v2_bot": "16W-0L (100.0%, diff +1988.3, max_ms=55)",
+      "opp_economic": "16W-0L (100.0%, diff +4293.8, max_ms=65)",
+      "opp_aggressive": "16W-0L (100.0%, diff +3573.6, max_ms=57)",
+      "opp_balanced": "15W-1L (93.75%, diff +5595.6, max_ms=91)"
+    },
+    "name": "v3_2_larger_fleet",
+    "env": {
+      "V3_CARRIERS": "1",
+      "V3_MAX_CARRIERS": "2",
+      "V3_SCOUT": "1",
+      "V3_FLEET_DIV": "27"
+    }
+  }
+]
